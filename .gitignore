@@ -1,0 +1,38 @@
+# Local environment files and n8n state
+.env
+.env.*
+!.env.example
+.n8n/
+node_modules/
+
+# Local credentials and authentication exports
+credentials/
+credentials.json
+credentials.local.*
+credentials-export*.json
+tokens/
+token.json
+tokens.json
+auth-token*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+/.tmp/
+/tmp/
+
+# Local databases and SQLite sidecars
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Operating system artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
